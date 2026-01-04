@@ -1,0 +1,6 @@
+@StockMarket_SocialMediaPlatform_HostAddress = http://localhost:5042
+
+GET {{StockMarket_SocialMediaPlatform_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

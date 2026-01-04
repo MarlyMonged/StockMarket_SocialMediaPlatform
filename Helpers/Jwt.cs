@@ -1,0 +1,10 @@
+﻿namespace StockMarket_SocialMediaPlatform.Helpers
+{
+    public class Jwt
+    {
+        public string Issuer { get; set; }
+        public string Audience { get; set; }
+        public string Key { get; set; }
+        public int DurationInMunites { get; set; }
+    }
+}
